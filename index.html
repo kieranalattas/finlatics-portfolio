@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aqil Ammar's student portfolio, projects and interests.">
+  <title>Aqil Ammar | Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#hero">Aqil<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <!-- STEP 1: Personalize your hero. -->
+    <section id="hero" class="hero container">
+      <div>
+        <p class="eyebrow">Engineering student &amp; aspiring web developer</p>
+        <h1>Hi, I'm<br><span>Aqil Ammar.</span></h1>
+        <p class="lead">Exploring the intersection of engineering, technology and meaningful digital experiences.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View my projects <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="monogram" aria-hidden="true">AA<span>.</span></div>
+        <div class="hero-caption"><span>Currently learning</span><strong>Building for the web</strong></div>
+      </div>
+    </section>
+    <!-- STEP 2: Write a short introduction. -->
+    <section id="about" class="section surface">
+      <div class="container about-grid">
+        <div><p class="eyebrow">01 / About</p><h2>Curious by nature.<br>Driven by learning.</h2></div>
+        <div>
+          <p>I'm an engineering undergraduate at Universiti Teknologi PETRONAS (UTP). I enjoy solving problems, learning how technology works and turning ideas into practical projects.</p>
+          <p>I'm currently developing my web development skills through hands-on projects, with an interest in technology, research and community initiatives.</p>
+          <ul class="skills" aria-label="Interests and skills">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Problem solving</li><li>Research</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- STEP 3: Add three project cards. Update details as your work evolves. -->
+    <section id="projects" class="section container">
+      <div class="section-head"><div><p class="eyebrow">02 / Projects</p><h2>Selected work</h2></div><p>A few of the ideas I've been working on.</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual tamar" aria-hidden="true"><div class="mini-site"><span class="mini-brand">tamar.</span><span class="mini-line"></span><div class="mini-products"><i></i><i></i><i></i></div><span class="mini-line short"></span></div></div>
+          <div class="project-body">
+            <span class="status">In development</span>
+            <h3>Tamar</h3>
+            <p>An e-commerce website concept for premium dates, exploring product listings, shopping and customer accounts.</p>
+            <details><summary aria-label="Project details for Tamar">Project details</summary><p>Focus: storefront design, product navigation and order experience. The project is still under development.</p></details>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual research" aria-hidden="true"><div class="paper"><span class="paper-title">AI &amp; FIQH</span><i></i><i></i><i></i><i></i><span class="paper-mark">Research notes</span></div></div>
+          <div class="project-body">
+            <span class="status">Ongoing research</span>
+            <h3>AI &amp; Fiqh Research</h3>
+            <p>Exploring responsible use of artificial intelligence through Islamic ethics, source verification and trust.</p>
+            <details><summary aria-label="Project details for AI &amp; Fiqh Research">Project details</summary><p>Focus: researching scholarly sources and developing questions about AI-generated information and responsible sharing. This is a research project, not a published paper.</p></details>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual portfolio" aria-hidden="true"><div class="mini-site"><div class="mini-nav"><b>AA.</b><span>···</span></div><div class="mini-hero"><div>Hi, I'm<br><b>Aqil.</b></div><strong>AA.</strong></div><div class="mini-tiles"><i></i><i></i><i></i></div></div></div>
+          <div class="project-body">
+            <span class="status finished">Working demo</span>
+            <h3>Personal Portfolio</h3>
+            <p>A responsive website that introduces my interests, showcases my projects and provides a contact interface.</p>
+            <details><summary aria-label="Project details for Personal Portfolio">Project details</summary><p>Built with HTML, CSS and JavaScript. This is the Finlatics Project 1 assignment and the page you're viewing now.</p></details>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- STEP 4: Contact form. This version prepares a local draft, not a sent email. -->
+    <section id="contact" class="section surface">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">03 / Contact</p><h2>Let's connect.</h2><p>Have a project idea or question? Prepare a message using the form.</p><p class="note" id="contact-note">This demonstration creates a draft on your device. It doesn't send or store your information on a server.</p></div>
+        <!-- Show the form only after JavaScript has attached its handlers.
+             The dialog method also prevents a normal network submission. -->
+        <p id="form-fallback">The draft tool needs JavaScript. Enable it and reload the page, or write your message in your email app.</p>
+        <form id="contact-form" method="dialog" aria-label="Prepare a message" aria-describedby="contact-note" hidden>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Name" required maxlength="100"></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="What would you like to discuss?" required maxlength="2000"></textarea></div>
+          <button class="button primary" type="submit">Prepare message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <div id="draft-panel" hidden>
+            <label for="draft">Your message draft</label>
+            <textarea id="draft" rows="6" readonly></textarea>
+            <button type="button" class="button secondary" id="copy-draft">Copy message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="container footer"><span>© <span id="year">2026</span> Aqil Ammar</span><a href="#hero">Back to top ↑</a></footer>
+</body>
+</html>

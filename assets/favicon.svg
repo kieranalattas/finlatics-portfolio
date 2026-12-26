@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>AA.</title>
+  <rect width="64" height="64" rx="13" fill="#10151d"/>
+  <path fill="#f4f7fa" fill-rule="evenodd" d="M3 48 12 16H21L30 48H22L20 41H12L10 48ZM14 34H18L16 25Z"/>
+  <path fill="#78e6d0" fill-rule="evenodd" d="M26 48 35 16H44L53 48H45L43 41H35L33 48ZM37 34H41L39 25Z"/>
+  <circle cx="57" cy="44" r="4" fill="#78e6d0"/>
+</svg>
